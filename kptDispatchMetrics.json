@@ -1,0 +1,13 @@
+{
+  "heavyClearedIds": [
+    "KPT-401",
+    "KPT-403",
+    "KPT-406"
+  ],
+  "berthClearedTonnage": {
+    "East-Wharf-01": 70,
+    "East-Wharf-02": 0,
+    "West-Wharf-01": 31
+  },
+  "verificationNote": "Verified: heavyClearedIds == ['KPT-401', 'KPT-403', 'KPT-406'] and berthClearedTonnage == {'East-Wharf-01': 70, 'East-Wharf-02': 0, 'West-Wharf-01': 31}"
+}

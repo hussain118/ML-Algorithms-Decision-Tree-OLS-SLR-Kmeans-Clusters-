@@ -1,0 +1,72 @@
+{
+  "status": "success",
+  "portName": "Karachi Port Trust",
+  "berths": [
+    {
+      "berthId": "East-Wharf-01",
+      "containers": [
+        {
+          "containerId": "KPT-401",
+          "importer": "Tariq Textiles",
+          "weightTons": 28,
+          "isCleared": true,
+          "hazardTags": [
+            "flammable"
+          ]
+        },
+        {
+          "containerId": "KPT-402",
+          "importer": "Mehran Chemicals",
+          "weightTons": 35,
+          "isCleared": false,
+          "hazardTags": [
+            "corrosive",
+            "toxic"
+          ]
+        },
+        {
+          "containerId": "KPT-403",
+          "importer": "Sindh Steel Works",
+          "weightTons": 42,
+          "isCleared": true,
+          "hazardTags": []
+        }
+      ]
+    },
+    {
+      "berthId": "East-Wharf-02",
+      "containers": [
+        {
+          "containerId": "KPT-404",
+          "importer": "Indus Pharma",
+          "weightTons": 18,
+          "isCleared": false,
+          "hazardTags": [
+            "coldChain"
+          ]
+        },
+        {
+          "containerId": "KPT-405",
+          "importer": "Clifton Exports",
+          "weightTons": 22,
+          "isCleared": false,
+          "hazardTags": []
+        }
+      ]
+    },
+    {
+      "berthId": "West-Wharf-01",
+      "containers": [
+        {
+          "containerId": "KPT-406",
+          "importer": "Lyari Logistics",
+          "weightTons": 31,
+          "isCleared": true,
+          "hazardTags": [
+            "heavy"
+          ]
+        }
+      ]
+    }
+  ]
+}
